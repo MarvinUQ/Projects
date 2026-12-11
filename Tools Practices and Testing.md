@@ -22,3 +22,5 @@
 **Local Router Origin vs. Routed Ingress:** Pinging from pfSense's Diagnostics tool (WAN source 10.10.0.1) originates directly on the firewall rather than arriving as routed WAN ingress traffic from Kali, bypassing WAN ingress filtering and confirming basic Layer 3 reachability to 192.168.200.10
 
 **Host Firewall Posture:** Even on the same subnet, Windows Server 2025 and Windows 11 evaluate inbound discovery probes independently under host firewall rules and network profiles, so a silent response does not prove a host is powered off.
+
+- **Analyst & GRC Takeaway:** Do not treat non-response in nmap -sn as proof that an asset is offline—especially across segmented zones or hardened servers. Pair active discovery with firewall/flow logs, asset inventory, and host-level checks, and verify that perimeter/host firewall rules match intended segmentation and monitoring policies.
