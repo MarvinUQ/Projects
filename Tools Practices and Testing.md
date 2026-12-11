@@ -23,4 +23,4 @@
 
 **Host Firewall Posture:** Even on the same subnet, Windows Server 2025 and Windows 11 evaluate inbound discovery probes independently under host firewall rules and network profiles, so a silent response does not prove a host is powered off.
 
-- **Analyst & GRC Takeaway:** Do not treat non-response in nmap -sn as proof that an asset is offline—especially across segmented zones or hardened servers. Pair active discovery with firewall/flow logs, asset inventory, and host-level checks, and verify that perimeter/host firewall rules match intended segmentation and monitoring policies.
+**-Analyst & GRC Takeaway:** Do not treat non-response in nmap -sn as proof that an asset is offline—especially across segmented zones or hardened servers. Pair active discovery with firewall/flow logs, asset inventory, and host-level checks, and verify that perimeter/host firewall rules match intended segmentation and monitoring policies.
