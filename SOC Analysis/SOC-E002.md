@@ -1,6 +1,6 @@
 # SOC-E002: Detecting and Closing an RDP Brute-Force Blind Spot
 
-Oct 20, 2026 · @Marvin
+Oct 20, 2026 · Marvin Umaña
 
 *Defense-side record. The attack itself — Hydra's RDP brute force against Win11Lab — is documented in PTest-E002.*
 
